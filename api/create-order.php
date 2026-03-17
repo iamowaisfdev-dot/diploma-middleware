@@ -59,7 +59,7 @@ $lineItems = [
 // Upgrades — sirf selected hone par add hoga
 if (!empty($state["Diploma Cover"]) && $state["Diploma Cover"] !== "None") {
     $lineItems[] = [
-        "variantId"  => "gid://shopify/ProductVariant/" . $VARIANT_IDS["cover"],
+        "merchandiseId"  => "gid://shopify/ProductVariant/" . $VARIANT_IDS["cover"],
         "quantity"   => 1,
         "attributes" => [
             ["key" => "Cover Type", "value" => $state["Diploma Cover"]],
@@ -69,7 +69,7 @@ if (!empty($state["Diploma Cover"]) && $state["Diploma Cover"] !== "None") {
 
 if (!empty($state["Emblem Upgrade"]) && $state["Emblem Upgrade"] !== "No Upgrade") {
     $lineItems[] = [
-        "variantId"  => "gid://shopify/ProductVariant/" . $VARIANT_IDS["emblem"],
+        "merchandiseId"  => "gid://shopify/ProductVariant/" . $VARIANT_IDS["emblem"],
         "quantity"   => 1,
         "attributes" => [
             ["key" => "Emblem Type", "value" => $state["Emblem Upgrade"]],
@@ -79,7 +79,7 @@ if (!empty($state["Emblem Upgrade"]) && $state["Emblem Upgrade"] !== "No Upgrade
 
 if (!empty($state["Proofing Selection"]) && $state["Proofing Selection"] !== "No Proof") {
     $lineItems[] = [
-        "variantId"  => "gid://shopify/ProductVariant/" . $VARIANT_IDS["proofing"],
+        "merchandiseId"  => "gid://shopify/ProductVariant/" . $VARIANT_IDS["proofing"],
         "quantity"   => 1,
         "attributes" => [
             ["key" => "Proofing", "value" => $state["Proofing Selection"]],
