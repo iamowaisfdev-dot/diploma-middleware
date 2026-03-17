@@ -44,7 +44,7 @@ if (!$deliveryVariant) {
 // Base line item — diploma details as attributes
 $lineItems = [
     [
-        "variantId"  => "gid://shopify/ProductVariant/" . $deliveryVariant,
+        "merchandiseId"  => "gid://shopify/ProductVariant/" . $deliveryVariant,
         "quantity"   => 1,
         "attributes" => [
             ["key" => "Student Name", "value" => $state["Student Name"]     ?? ""],
@@ -124,12 +124,12 @@ $response = curl_exec($ch);
 curl_close($ch);
 
 // TEMPORARY DEBUG - baad mein hata dena
-echo json_encode([
-    "debug_raw" => json_decode($response, true),
-    "debug_token_set" => !empty($STOREFRONT_TOKEN),
-    "debug_shop" => $SHOP
-]);
-exit;
+// echo json_encode([
+//     "debug_raw" => json_decode($response, true),
+//     "debug_token_set" => !empty($STOREFRONT_TOKEN),
+//     "debug_shop" => $SHOP
+// ]);
+// exit;
 
 $data   = json_decode($response, true);
 $cart   = $data["data"]["cartCreate"]["cart"]       ?? null;
